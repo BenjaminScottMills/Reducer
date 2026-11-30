@@ -10,6 +10,10 @@ public class CustomReducerList : MonoBehaviour
     public GameObject folderButtonPrefab;
     public List<SidebarButton> customButtons;
     public GameObject newReducerAndFolderButtons;
+    public GenericButton newReducerButton;
+    public GenericButton newFolderButton;
+    public ReducerMenu addReducerMenu;
+    public Solution solution;
     public FixedReducerList fixedReducerList;
     public BoxCollider2D boxCollider;
     public Vector2 offset;
@@ -24,7 +28,28 @@ public class CustomReducerList : MonoBehaviour
     {
         baseColliderOffset = boxCollider.offset;
         basePosition = transform.localPosition;
+
+        newReducerButton.invoker = new NewReducerButtonInvoker{reducerMenu = addReducerMenu};
+        newFolderButton.invoker = new NewFolderButtonInvoker{sol = solution};
     }
+
+    class NewReducerButtonInvoker : GenericButton.MethodInvoker
+    {
+        public ReducerMenu reducerMenu;
+        public override void InvokeMethod()
+        {
+            reducerMenu.Setup();
+        }
+    };
+
+    class NewFolderButtonInvoker : GenericButton.MethodInvoker
+    {
+        public Solution sol;
+        public override void InvokeMethod()
+        {
+            sol.AddFolder();
+        }
+    };
 
     public ReducerButton AddReducerButton(Reducer r, bool setActive = true, bool updatePosition = true)
     {

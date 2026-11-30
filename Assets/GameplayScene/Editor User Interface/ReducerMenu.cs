@@ -35,6 +35,7 @@ public class ReducerMenu : MonoBehaviour
     public void Setup()
     {
         // Set all fields to default values
+        gameObject.SetActive(true);
         var bottom = Camera.main.ScreenToWorldPoint(new Vector3(0, 0)).y;
         transform.localPosition = baseOffset;
 

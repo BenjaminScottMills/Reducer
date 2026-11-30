@@ -14,7 +14,7 @@ public class GenericButton : UIPointerHoverDetector, IPointerClickHandler
         if (pointerEventData.button == PointerEventData.InputButton.Left || allowNonLeftClicks)
         {
             invoker.pointerEventData = pointerEventData;
-            invoker?.InvokeMethod();
+            invoker.InvokeMethod();
         }
     }
 
