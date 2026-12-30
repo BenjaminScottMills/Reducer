@@ -3,6 +3,7 @@ using System.Collections.Generic;
 using UnityEngine.UI;
 using UnityEngine;
 using System.Linq;
+using System;
 
 public class FolderButton : SidebarButton
 {
@@ -64,7 +65,8 @@ public class FolderButton : SidebarButton
         {
             if (modifiable && (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift)))
             {
-                mouseNode.StartDraggingSidebarButton(this);
+                throw new NotImplementedException("To Implement for UI update"); // probably do this by passing in the "row element" thing
+                // mouseNode.StartDraggingSidebarButton(this);
             }
             else
             {

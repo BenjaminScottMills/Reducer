@@ -51,8 +51,8 @@ public class ReducerButton : SidebarButton, ICanvasRaycastFilter
             {
                 if (Input.GetKey(KeyCode.LeftShift) || Input.GetKey(KeyCode.RightShift))
                 {
-                    Debug.Log("To Implement for UI update"); // probably do this by passing in the "row element" thing
-                    mouseNode.StartDraggingSidebarButton(reducer.isChild ? parentButton : this);
+                    throw new NotImplementedException("To Implement for UI update"); // probably do this by passing in the "row element" thing
+                    // mouseNode.StartDraggingSidebarButton(reducer.isChild ? parentButton : this);
                 }
                 else
                 {
