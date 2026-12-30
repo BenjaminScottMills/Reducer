@@ -3547,7 +3547,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: ab634c236b450bc469ac9207ed8e64a2, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  customReducerList: {fileID: 572047288}
+  customReducerList: {fileID: 1028384436}
   aboveButtonIdx: 0
   currentlyHoveredFolder: {fileID: 0}
   visual: {fileID: 345299180}
@@ -4280,7 +4280,7 @@ MonoBehaviour:
   editorScreen: {fileID: 1473881412}
   testScreen: {fileID: 315940833}
   rightSidebar: {fileID: 1053681474}
-  customReducerList: {fileID: 572047288}
+  customReducerList: {fileID: 1028384436}
   fixedReducerList: {fileID: 761875610}
   testCasesList: {fileID: 155761393}
 --- !u!61 &1090522434
@@ -4380,7 +4380,7 @@ MonoBehaviour:
   mouseNode: {fileID: 1384790493}
   currentReducer: {fileID: 0}
   reducerPrefab: {fileID: 7035577877054418780, guid: 2247df583972bd64980a0a0a0113cbab, type: 3}
-  customReducerList: {fileID: 572047288}
+  customReducerList: {fileID: 1028384436}
   importFolderContents: {fileID: 8260589272974192694}
   requirementsTab: {fileID: 1687667642}
   localReducersUnlocked: 1
@@ -10617,7 +10617,7 @@ PrefabInstance:
     - target: {fileID: 2692748726864418669, guid: ca02920faaac30047aa8727db5448a56, type: 3}
       propertyPath: customReducerList
       value: 
-      objectReference: {fileID: 572047288}
+      objectReference: {fileID: 1028384436}
     - target: {fileID: 2692748726864418670, guid: ca02920faaac30047aa8727db5448a56, type: 3}
       propertyPath: m_RootOrder
       value: 0
